@@ -1,0 +1,320 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('./assets/fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: 'Inter';
+    font-size: clamp(0.7rem, 1vw + 0.5rem, 1rem);
+}
+
+.container {
+    margin: 0.5rem 6rem;
+    height: 100vh;
+    color: black;
+}
+
+.nav_bar {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    width: 70%;
+    margin-bottom: 1rem;
+}
+
+.close-item {
+    display: none;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    gap: 1.7rem;
+}
+
+li a {
+    display: block;
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    color: hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 40% 30% 20%;
+    gap: 2rem;
+}
+
+.one {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.one img {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+#mobile {
+    display: none;
+}
+
+.two {
+    grid-column-start: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+
+    background-color: hsl(240, 100%, 5%);
+    color: hsl(233, 8%, 79%);
+    padding: 1.5rem;
+}
+
+.two h2 {
+    color: hsl(35, 77%, 62%);
+}
+
+.two h3 {
+    color: hsl(36, 100%, 99%);
+}
+
+.two h3:hover {
+    color: hsl(35, 77%, 62%);
+}
+
+.two p {
+    color: hsl(233, 8%, 79%);
+}
+
+hr {
+    border: none;
+    height: 0.1px;
+    background-color: hsl(233, 8%, 79%);
+    margin: 2rem 0;
+}
+
+button {
+    background-color: hsl(5, 85%, 63%);
+    border: none;
+    padding: 0 3rem;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+p {
+    color: hsl(236, 13%, 42%);
+}
+
+.five,
+.six,
+.seven {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 8rem;
+}
+
+.mini4 h2 {
+    color: hsl(5, 85%, 63%);
+    margin: 0;
+}
+
+.mini4 h3 {
+    margin: 0.5rem 0;
+}
+
+.mini4 h3:hover {
+    color: hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+
+.six,
+.seven {
+    gap: 0;
+    
+}
+
+.mini3 {
+  height: 90px;
+  aspect-ratio: 4 / 3;
+}
+
+.mini3 img {
+  width: 80%;
+  height: 150%;
+  object-fit: cover;
+}
+
+
+.mini5 {
+    display: none;
+}
+
+.attribution {
+    width: fit-content;
+    margin: 2rem auto;
+    background-color: rgb(44, 10, 10);
+    border-radius: 10px;
+    padding: 1.2rem;
+    text-align: center;
+    color: white;
+    box-shadow: 10px 5px 15px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease;
+    font-size: large;
+}
+
+.attribution:hover {
+    transform: scale(1.15);
+}
+
+a {
+    color: rgba(245, 214, 203, 0.767);
+    font-size: large;
+}
+
+@media (max-width: 400px) {
+
+    .container {
+        margin: 0;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .nav_bar {
+        width: 100%;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+    }
+
+    .grid {
+        grid-template-columns: auto;
+        grid-template-rows: auto;
+    }
+
+    .one,
+    .two,
+    .three,
+    .four,
+    .five,
+    .six,
+    .seven {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .one {
+        order: 1;
+    }
+    .two {
+        order: 4;
+    }
+    .three {
+        order: 2;
+    }
+    .four {
+        order: 3;
+    }
+    .five {
+        order: 5;
+        margin-bottom: 2rem;
+    }
+    .six {
+        order: 6;
+        margin-bottom: 2rem;
+    }
+    .seven {
+        order: 7;
+        margin-bottom: 4rem;
+    }
+
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+        background-color: white;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 66%;
+        height: 100vh;
+        z-index: 100;
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+    }
+
+    ul.open {
+        transform: translateX(0);
+    }
+
+    .mini5 {
+        display: inline;
+    }
+
+    #desktop {
+        display: none;
+    }
+
+    #mobile {
+        display: inline;
+        width: 100%;
+        margin: 0;
+    }
+
+    .two {
+        margin: 2rem 0;
+    }
+
+    .three h1 {
+        margin: 0;
+    }
+
+    .four p {
+        margin-top: 0;
+    }
+
+    .five {
+        gap: 1rem;
+    }
+
+    #close {
+  display: none;
+  width: 24px;
+  cursor: pointer;
+}
+
+ul.open #close {
+  display: block;
+}
+
+.close-item {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 2rem;
+  padding: 20px;
+}
+
+ 
+
+}
